@@ -157,6 +157,6 @@ Model cevabını **JSON** olarak döndürür ve arayüz bunu dört parçaya ayı
 ---
 
 ## Ekip
-- Fatma Ece Koç
-- Zehra Sidar Tan
 - Ebrarsu Şen
+- Zehra Sidar Tan
+- Fatma Ece Koç
