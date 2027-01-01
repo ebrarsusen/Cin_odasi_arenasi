@@ -1,4 +1,5 @@
 Çin Odası Arenası
+
 Yapay zekâ doğru cevap verdiğinde, gerçekten anlamış mı olur?
 Çin Odası Arenası, yapay zekâ kullanıcıları için hazırlanmış bir test ortamıdır. Kullanıcı bir dedektif gibi davranır, model ise sorgulanan taraftır. Model sorulara cevap verir, ardından kendi cevabının dayanaklarını, belirsizliklerini ve sınırlarını açıklar. Amaç yapay zekânın anlayıp anlamadığını kanıtlamak değil, bu soruyu kullanıcı için görünür ve deneyimlenebilir hâle getirmektir.
 Öz-rapor kanıt değildir, incelenecek bir metindir.
