@@ -110,10 +110,6 @@ Model cevabını **JSON** olarak döndürür ve arayüz bunu dört parçaya ayı
 
 ---
 
-## Kurulum ve kullanım
-
-> *Buraya projenin yayınlandığı adresi ve depo bağlantısını ekleyin.*
-
 ### Yerelde çalıştırma
 1. Depoyu indirin veya klonlayın.
 2. `index.html` dosyasını tarayıcıda açın. Kurulum veya derleme adımı yoktur.
