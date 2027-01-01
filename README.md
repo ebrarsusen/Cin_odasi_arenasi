@@ -16,7 +16,6 @@
 - [Üç test modu](#üç-test-modu)
 - [Nasıl çalışır](#nasıl-çalışır)
 - [Teknik yapı](#teknik-yapı)
-- [Kurulum ve kullanım](#kurulum-ve-kullanım)
 - [Sınırlılıklar](#sınırlılıklar)
 - [Etik ve gizlilik](#etik-ve-gizlilik)
 - [Ekip](#ekip)
